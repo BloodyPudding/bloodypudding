@@ -25,6 +25,7 @@
 ### 🚀 Проекты
 
 - 🤖 [**AI Pipeline**](https://github.com/BloodyPudding/ai-pipeline): собственный мультиагентный конвейер разработки на Claude API (TypeScript, Vue 3, SQLite). Автоматизирует цикл «задача → план → код → ревью → тесты».
+- 🔔 [**Deskbell**](https://github.com/BloodyPudding/deskbell): Telegram-секретарь на Business API. Отвечает за меня, когда это безопасно, а остальное приносит черновиками. Работает с Gemini, Claude, OpenRouter и Ollama.
 - 🐱 [**Фарлум**](https://pharloom.bloodypudding.com/): плюшевый 3D-кот прямо в браузере, его можно погладить и покормить.
 - 🏡 [**Двор**](https://vk.ru/app54942950): мультиплеерная игра в VK Играх, запускается из ВКонтакте.
 - 🎮 **Игровой дневник:** [Telegram-канал](https://t.me/bl00dypudd1ng), в который каждый день попадают мои отзывы и статистика из Steam.
